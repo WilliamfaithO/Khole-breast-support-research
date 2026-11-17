@@ -1,0 +1,72 @@
+[
+ {
+  "question": "Breast weight from volume",
+  "level": "High",
+  "pct": 90,
+  "why": "Density of 945 kg/m3 comes from a pooled analysis of 111,123 measurements (Sanchez et al. 2016, full text) and an independent MRI study found 935 (Norris et al. 2022).",
+  "raise_by": "Nothing needed."
+ },
+ {
+  "question": "Design direction: band carries the load, every contact wide, wide vertical straps, lift and hold close",
+  "level": "High",
+  "pct": 85,
+  "why": "Basic mechanics (pressure = tension / (radius x width)) plus direct measurement: the 4.5 cm strap gave the lowest pressure and discomfort (Coltman et al. 2015); bands work at 12-28% stretch (Yu et al. 2022; Sun et al. 2019).",
+  "raise_by": "Strap load cell test in a tight and a loose band."
+ },
+ {
+  "question": "Model pressures for D to DD cups",
+  "level": "Moderate",
+  "pct": 60,
+  "why": "Model reads 25-40% low against measured strap pressure in D-E cups and overlaps the range measured under 2 cm straps (Park et al. 2019).",
+  "raise_by": "Pressure film under band, strap and frame ends."
+ },
+ {
+  "question": "A first prototype is more comfortable than testers' current bras",
+  "level": "Moderate",
+  "pct": 60,
+  "why": "80-93% wear the wrong size and most straps are narrow, so there is room to improve. But lower pressure did not always mean lower reported discomfort (McGhee et al. 2020, abstract).",
+  "raise_by": "Wear trial of two or three hand-made prototypes."
+ },
+ {
+  "question": "Model pressures at target sizes (above 1200 mL per side)",
+  "level": "Low",
+  "pct": 35,
+  "why": "No pressure or force measurement read in full comes from a wearer known to be above about 800 mL per side. Friction, rib-cage taper and shoulder radius are assumed. Band tipping is not modelled.",
+  "raise_by": "Measurements on 5-10 wearers above 1200 mL; McGhee et al. 2013 in full."
+ },
+ {
+  "question": "A wire-free or soft-frame design supports 1200 mL and above acceptably",
+  "level": "Low",
+  "pct": 40,
+  "why": "Encouraging: a wire removed only 7-16% of motion in C cups (Chen et al. 2021). Discouraging: wire-free shaped the breast three-fifths as much in one 36C wearer (Sun et al. 2019), and knits are untested above C cup.",
+  "raise_by": "Prototype at 1200 mL and above; Wang et al. 2019 in full."
+ },
+ {
+  "question": "A simple size range sold by band, not cup letter",
+  "level": "Low",
+  "pct": 40,
+  "why": "Band size matched in 69% of plus-size women and cup size in 8% (Sewwandi 2025, n=51). One small study.",
+  "raise_by": "Underbust and breast measurements in the first market."
+ },
+ {
+  "question": "Fit for the first market (bodies, heat, humidity, hand washing)",
+  "level": "Low",
+  "pct": 30,
+  "why": "No study read comes from an African population, and none tests hand washing or humid heat.",
+  "raise_by": "The user-needs study; wash and heat cycling of elastics."
+ },
+ {
+  "question": "The product reduces back or shoulder pain",
+  "level": "Low",
+  "pct": 25,
+  "why": "Pain was unrelated to fit in young women (Wood et al. 2008); breast size, not fit, went with pain in older women (Spencer & Briffa 2013). A bra changes spinal torque only by holding the breast closer.",
+  "raise_by": "Make it a study hypothesis. Do not claim it."
+ },
+ {
+  "question": "Low price at scale",
+  "level": "Not assessable yet",
+  "pct": null,
+  "why": "No cost data retrieved. Direction only: a standard bra has about 20 parts (Filipe 2015), and a one-piece knit removes most sewing.",
+  "raise_by": "Quotes from knit and cut-and-sew suppliers."
+ }
+]
